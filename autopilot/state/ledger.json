@@ -279,6 +279,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261125-2338-computer.mp4"
+  },
+  {
+   "at": "2026-11-29T01:17:44+00:00",
+   "id": "20261129-0117-sentence",
+   "motif": "editorial",
+   "script": "whole-podcast",
+   "lines": [
+    "nobody watches your whole podcast."
+   ],
+   "theme": "editorial",
+   "caption": "nobody watches your whole podcast.",
+   "ai_written": false,
+   "track": "generated-house",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b0b7de55e276ead9fec1f7b",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b0b7df11a50ad4050823cd2",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261129-0117-sentence.mp4"
   }
  ]
 }
