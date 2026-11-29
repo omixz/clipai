@@ -307,6 +307,35 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261129-0117-sentence.mp4"
+  },
+  {
+   "at": "2026-11-29T17:53:35+00:00",
+   "id": "20261129-1753-growth",
+   "motif": "growth",
+   "script": null,
+   "lines": [
+    "one video a week.",
+    "seven posts a week."
+   ],
+   "theme": "gold",
+   "caption": "one long video a week becomes a week of daily posts.",
+   "ai_written": false,
+   "track": "generated-lofi",
+   "voice": null,
+   "footage_ids": null,
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b0c66d37409e3e8629b51ea",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b0c66df3e3c740122d27615",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261129-1753-growth.mp4"
   }
  ]
 }
