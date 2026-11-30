@@ -336,6 +336,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261129-1753-growth.mp4"
+  },
+  {
+   "at": "2026-11-30T00:19:58+00:00",
+   "id": "20261130-0019-waveform",
+   "motif": "editorial",
+   "script": "consistency",
+   "lines": [
+    "the most consistent creators win."
+   ],
+   "theme": "editorial",
+   "caption": "the most consistent creators win.",
+   "ai_written": false,
+   "track": "generated-phonk",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b0cc1d0f3fb6202567ed146",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b0cc1db3e3c740122fd86ae",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261130-0019-waveform.mp4"
   }
  ]
 }
