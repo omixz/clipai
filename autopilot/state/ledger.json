@@ -364,6 +364,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261130-0019-waveform.mp4"
+  },
+  {
+   "at": "2026-11-30T23:26:20+00:00",
+   "id": "20261130-2326-credits",
+   "motif": "editorial",
+   "script": "mid-sentence",
+   "lines": [
+    "the clip that ends mid-sentence."
+   ],
+   "theme": "editorial",
+   "caption": "the clip that ends mid-sentence.",
+   "ai_written": false,
+   "track": "generated-house",
+   "voice": "en-US-BrianMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b0e06aa2a8bcb254014614a",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b0e06b572c127ea56fcd9ea",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261130-2326-credits.mp4"
   }
  ]
 }
