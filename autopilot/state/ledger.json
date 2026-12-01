@@ -392,6 +392,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261130-2326-credits.mp4"
+  },
+  {
+   "at": "2026-12-01T16:08:38+00:00",
+   "id": "20261201-1608-computer",
+   "motif": "editorial",
+   "script": "first-second",
+   "lines": [
+    "the first second decides everything."
+   ],
+   "theme": "editorial",
+   "caption": "the first second decides everything.",
+   "ai_written": false,
+   "track": "generated-lofi",
+   "voice": "en-US-ChristopherNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b0ef18078acef949a848c9c",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b0ef18b2a649b4aa974246e",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261201-1608-computer.mp4"
   }
  ]
 }
