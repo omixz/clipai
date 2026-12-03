@@ -420,6 +420,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261201-1608-computer.mp4"
+  },
+  {
+   "at": "2026-12-03T16:36:45+00:00",
+   "id": "20261203-1636-sentence",
+   "motif": "editorial",
+   "script": "gpu",
+   "lines": [
+    "your computer sleeps every night."
+   ],
+   "theme": "editorial",
+   "caption": "your computer sleeps every night.",
+   "ai_written": false,
+   "track": "generated-phonk",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b119af6cdbf63cbfa26ea69",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b119b010d0c71d806742580",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261203-1636-sentence.mp4"
   }
  ]
 }
