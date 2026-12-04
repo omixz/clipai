@@ -448,6 +448,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261203-1636-sentence.mp4"
+  },
+  {
+   "at": "2026-12-04T18:00:34+00:00",
+   "id": "20261204-1800-waveform",
+   "motif": "editorial",
+   "script": "credits",
+   "lines": [
+    "credits are a tax on creators."
+   ],
+   "theme": "editorial",
+   "caption": "credits are a tax on creators.",
+   "ai_written": false,
+   "track": "generated-house",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b130043806128bcd4457834",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b13004f31ea7d1e8fca95d8",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261204-1800-waveform.mp4"
   }
  ]
 }
