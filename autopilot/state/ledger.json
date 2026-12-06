@@ -560,6 +560,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261206-1711-split.mp4"
+  },
+  {
+   "at": "2026-12-06T23:24:23+00:00",
+   "id": "20261206-2324-sentence",
+   "motif": "editorial",
+   "script": "editor",
+   "lines": [
+    "you don't need an editor for this."
+   ],
+   "theme": "editorial",
+   "caption": "you don't need an editor for this.",
+   "ai_written": false,
+   "track": "generated-lofi",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b15eef2ae5ec0475a7749b9",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b15eefdae5ec0475a775377",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261206-2324-sentence.mp4"
   }
  ]
 }
