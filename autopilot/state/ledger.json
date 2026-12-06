@@ -504,6 +504,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261205-0100-split.mp4"
+  },
+  {
+   "at": "2026-12-06T00:07:26+00:00",
+   "id": "20261206-0007-cut",
+   "motif": "editorial",
+   "script": "captions",
+   "lines": [
+    "most people watch on mute."
+   ],
+   "theme": "editorial",
+   "caption": "most people watch on mute.",
+   "ai_written": false,
+   "track": "generated-phonk",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b14a7a9917a597feb6fcb58",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b14a7b58f3fff7d72a0f3d1",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261206-0007-cut.mp4"
   }
  ]
 }
