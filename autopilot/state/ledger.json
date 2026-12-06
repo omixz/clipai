@@ -532,6 +532,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261206-0007-cut.mp4"
+  },
+  {
+   "at": "2026-12-06T17:11:52+00:00",
+   "id": "20261206-1711-split",
+   "motif": "editorial",
+   "script": "framing",
+   "lines": [
+    "stop cropping your guests out."
+   ],
+   "theme": "editorial",
+   "caption": "stop cropping your guests out.",
+   "ai_written": false,
+   "track": "generated-house",
+   "voice": "en-US-ChristopherNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b1597e90b3f568c37c18cc9",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b1597f453f3e69d92d23b84",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261206-1711-split.mp4"
   }
  ]
 }
