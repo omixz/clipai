@@ -588,6 +588,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261206-2324-sentence.mp4"
+  },
+  {
+   "at": "2026-12-13T17:46:50+00:00",
+   "id": "20261213-1746-cut",
+   "motif": "editorial",
+   "script": "whole-podcast",
+   "lines": [
+    "nobody watches your whole podcast."
+   ],
+   "theme": "editorial",
+   "caption": "nobody watches your whole podcast.",
+   "ai_written": false,
+   "track": "generated-phonk",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b1eda8174fb133409677dfe",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b1eda8c74fb133409677f46",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261213-1746-cut.mp4"
   }
  ]
 }
