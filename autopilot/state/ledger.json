@@ -616,6 +616,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261213-1746-cut.mp4"
+  },
+  {
+   "at": "2026-12-16T01:14:09+00:00",
+   "id": "20261216-0114-sentence",
+   "motif": "editorial",
+   "script": "consistency",
+   "lines": [
+    "the most consistent creators win."
+   ],
+   "theme": "editorial",
+   "caption": "the most consistent creators win.",
+   "ai_written": false,
+   "track": "generated-house",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b21e67e15fab30c3c4934ec",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b21e68915fab30c3c4934fb",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261216-0114-sentence.mp4"
   }
  ]
 }
