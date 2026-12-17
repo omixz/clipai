@@ -644,6 +644,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261216-0114-sentence.mp4"
+  },
+  {
+   "at": "2026-12-17T16:37:03+00:00",
+   "id": "20261217-1637-computer",
+   "motif": "editorial",
+   "script": "mid-sentence",
+   "lines": [
+    "the clip that ends mid-sentence."
+   ],
+   "theme": "editorial",
+   "caption": "the clip that ends mid-sentence.",
+   "ai_written": false,
+   "track": "generated-lofi",
+   "voice": "en-US-BrianMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b241012419e5fc94184b1af",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b24101dfc37fece82a139d1",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261217-1637-computer.mp4"
   }
  ]
 }
