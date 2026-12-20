@@ -700,6 +700,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261218-0042-waveform.mp4"
+  },
+  {
+   "at": "2026-12-20T00:59:26+00:00",
+   "id": "20261220-0059-waveform",
+   "motif": "editorial",
+   "script": "gpu",
+   "lines": [
+    "your computer sleeps every night."
+   ],
+   "theme": "editorial",
+   "caption": "your computer sleeps every night.",
+   "ai_written": false,
+   "track": "generated-house",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b2728c4425e7504c46ff859",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b2728d08853afb10bf9f9e4",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261220-0059-waveform.mp4"
   }
  ]
 }
