@@ -728,6 +728,34 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261220-0059-waveform.mp4"
+  },
+  {
+   "at": "2026-12-22T01:27:32+00:00",
+   "id": "20261222-0127-split",
+   "motif": "editorial",
+   "script": "credits",
+   "lines": [
+    "credits are a tax on creators."
+   ],
+   "theme": "editorial",
+   "caption": "credits are a tax on creators.",
+   "ai_written": false,
+   "track": "generated-lofi",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b29d29263db521ce1129725",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": true,
+     "post_id": "6b29d29f57f52dcb11ecbffe",
+     "handoff": false
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261222-0127-split.mp4"
   }
  ]
 }
