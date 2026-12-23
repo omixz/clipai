@@ -783,6 +783,33 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261222-1648-sentence.mp4"
+  },
+  {
+   "at": "2026-12-23T17:19:43+00:00",
+   "id": "20261223-1719-computer",
+   "motif": "editorial",
+   "script": "captions",
+   "lines": [
+    "most people watch on mute."
+   ],
+   "theme": "editorial",
+   "caption": "most people watch on mute.",
+   "ai_written": false,
+   "track": "generated-house",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b2c033bc2a283d4c668967d",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": false,
+     "error": "Buffer rejected the instagram post: shareNow/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261223-1719-computer.mp4"
   }
  ]
 }
