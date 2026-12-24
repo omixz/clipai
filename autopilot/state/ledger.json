@@ -810,6 +810,33 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261223-1719-computer.mp4"
+  },
+  {
+   "at": "2026-12-24T17:46:36+00:00",
+   "id": "20261224-1746-split",
+   "motif": "editorial",
+   "script": "framing",
+   "lines": [
+    "stop cropping your guests out."
+   ],
+   "theme": "editorial",
+   "caption": "stop cropping your guests out.",
+   "ai_written": false,
+   "track": "generated-lofi",
+   "voice": "en-US-ChristopherNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b2d5b03799bc4be8f2b7742",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": false,
+     "error": "Buffer rejected the instagram post: shareNow/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261224-1746-split.mp4"
   }
  ]
 }
