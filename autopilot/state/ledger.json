@@ -864,6 +864,33 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261225-1747-credits.mp4"
+  },
+  {
+   "at": "2026-12-26T16:27:11+00:00",
+   "id": "20261226-1627-cut",
+   "motif": "editorial",
+   "script": "whole-podcast",
+   "lines": [
+    "nobody watches your whole podcast."
+   ],
+   "theme": "editorial",
+   "caption": "nobody watches your whole podcast.",
+   "ai_written": false,
+   "track": "generated-house",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b2feb863b7750b7ea105079",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": false,
+     "error": "Buffer rejected the instagram post: shareNow/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261226-1627-cut.mp4"
   }
  ]
 }
