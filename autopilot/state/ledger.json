@@ -891,6 +891,33 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261226-1627-cut.mp4"
+  },
+  {
+   "at": "2026-12-27T00:51:29+00:00",
+   "id": "20261227-0051-cut",
+   "motif": "editorial",
+   "script": "consistency",
+   "lines": [
+    "the most consistent creators win."
+   ],
+   "theme": "editorial",
+   "caption": "the most consistent creators win.",
+   "ai_written": false,
+   "track": "generated-lofi",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b3061a708ffecf39eb4afbd",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": false,
+     "error": "Buffer rejected the instagram post: shareNow/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261227-0051-cut.mp4"
   }
  ]
 }
