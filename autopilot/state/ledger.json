@@ -918,6 +918,33 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261227-0051-cut.mp4"
+  },
+  {
+   "at": "2026-12-27T23:56:44+00:00",
+   "id": "20261227-2356-credits",
+   "motif": "editorial",
+   "script": "mid-sentence",
+   "lines": [
+    "the clip that ends mid-sentence."
+   ],
+   "theme": "editorial",
+   "caption": "the clip that ends mid-sentence.",
+   "ai_written": false,
+   "track": "generated-phonk",
+   "voice": "en-US-BrianMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b31a650cd21efd262cce0fc",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": false,
+     "error": "Buffer rejected the instagram post: shareNow/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261227-2356-credits.mp4"
   }
  ]
 }
