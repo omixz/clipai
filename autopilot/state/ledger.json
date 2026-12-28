@@ -945,6 +945,33 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261227-2356-credits.mp4"
+  },
+  {
+   "at": "2026-12-28T17:51:35+00:00",
+   "id": "20261228-1751-computer",
+   "motif": "editorial",
+   "script": "first-second",
+   "lines": [
+    "the first second decides everything."
+   ],
+   "theme": "editorial",
+   "caption": "the first second decides everything.",
+   "ai_written": false,
+   "track": "generated-house",
+   "voice": "en-US-ChristopherNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b32a22d26472f34b870f37b",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": false,
+     "error": "Buffer rejected the instagram post: shareNow/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261228-1751-computer.mp4"
   }
  ]
 }
