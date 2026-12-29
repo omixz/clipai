@@ -972,6 +972,33 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261228-1751-computer.mp4"
+  },
+  {
+   "at": "2026-12-29T01:56:21+00:00",
+   "id": "20261229-0156-waveform",
+   "motif": "editorial",
+   "script": "gpu",
+   "lines": [
+    "your computer sleeps every night."
+   ],
+   "theme": "editorial",
+   "caption": "your computer sleeps every night.",
+   "ai_written": false,
+   "track": "generated-lofi",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b3313a47cf40506c8696127",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": false,
+     "error": "Buffer rejected the instagram post: shareNow/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261229-0156-waveform.mp4"
   }
  ]
 }
