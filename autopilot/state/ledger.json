@@ -999,6 +999,33 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261229-0156-waveform.mp4"
+  },
+  {
+   "at": "2026-12-29T23:41:03+00:00",
+   "id": "20261229-2341-waveform",
+   "motif": "editorial",
+   "script": "credits",
+   "lines": [
+    "credits are a tax on creators."
+   ],
+   "theme": "editorial",
+   "caption": "credits are a tax on creators.",
+   "ai_written": false,
+   "track": "generated-phonk",
+   "voice": "en-US-AndrewMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b344574f825697b227e7ff8",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": false,
+     "error": "Buffer rejected the instagram post: shareNow/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261229-2341-waveform.mp4"
   }
  ]
 }
