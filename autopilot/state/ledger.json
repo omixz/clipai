@@ -1026,6 +1026,33 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261229-2341-waveform.mp4"
+  },
+  {
+   "at": "2026-12-30T15:13:11+00:00",
+   "id": "20261230-1513-credits",
+   "motif": "editorial",
+   "script": "attention-myth",
+   "lines": [
+    "attention spans aren't short."
+   ],
+   "theme": "editorial",
+   "caption": "attention spans aren't short.",
+   "ai_written": false,
+   "track": "generated-house",
+   "voice": "en-US-BrianMultilingualNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b35200d066df54c828e35d0",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": false,
+     "error": "Buffer rejected the instagram post: shareNow/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20261230-1513-credits.mp4"
   }
  ]
 }
