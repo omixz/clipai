@@ -1080,6 +1080,33 @@
     }
    },
    "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20270101-0038-sentence.mp4"
+  },
+  {
+   "at": "2027-01-01T17:27:22+00:00",
+   "id": "20270101-1727-credits",
+   "motif": "editorial",
+   "script": "framing",
+   "lines": [
+    "stop cropping your guests out."
+   ],
+   "theme": "editorial",
+   "caption": "stop cropping your guests out.",
+   "ai_written": false,
+   "track": "generated-phonk",
+   "voice": "en-US-ChristopherNeural",
+   "footage_ids": [],
+   "platforms": {
+    "tiktok": {
+     "ok": true,
+     "post_id": "6b37e28c7dc5efb27357bd7d",
+     "handoff": false
+    },
+    "instagram": {
+     "ok": false,
+     "error": "Buffer rejected the instagram post: shareNow/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts. | addToQueue/meta: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts."
+    }
+   },
+   "video_url": "https://github.com/omixz/clipai/releases/download/marketing-media/20270101-1727-credits.mp4"
   }
  ]
 }
